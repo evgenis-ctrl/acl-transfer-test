@@ -2,8 +2,11 @@
   "schema_version": 3,
   "project": {
     "name": "Transfer rehearsal",
-    "repository": "evgenis-ctrl/acl-transfer-test",
+    "repository": "maragents/acl-transfer-test",
     "repository_id": 1513517654,
+    "previous_repositories": [
+      "evgenis-ctrl/acl-transfer-test"
+    ],
     "base_branch": "main",
     "id_prefix": "ACL",
     "id_offset": 9000
