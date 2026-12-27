@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "adoption": "draft",
+  "completion": "verified-stable-package",
+  "project": {
+    "name": "Transfer rehearsal",
+    "repository": "https://github.com/evgenis-ctrl/acl-transfer-test"
+  },
+  "workflow": {
+    "staging": false,
+    "main_branch": "main",
+    "stage_branch": "stage",
+    "required_checks": [
+      "descriptor",
+      "tracker-link"
+    ],
+    "execution": {
+      "schema_version": 3,
+      "implementation_limit": 5,
+      "review_limit": 5,
+      "batch_limit": 5
+    },
+    "process_instructions": {
+      "schema_version": 2,
+      "required_checks": [
+        "descriptor",
+        "tracker-link"
+      ]
+    }
+  }
+}
