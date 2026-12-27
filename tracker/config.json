@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "project": {
+    "name": "Transfer rehearsal",
+    "repository": "evgenis-ctrl/acl-transfer-test",
+    "repository_id": 1513517654,
+    "base_branch": "main",
+    "id_prefix": "ACL",
+    "id_offset": 9000
+  },
+  "completion_label": "Merged",
+  "workflow": [
+    "idea",
+    "backlog",
+    "todo",
+    "in_progress",
+    "review",
+    "approved",
+    "merged"
+  ],
+  "priorities": [
+    "high",
+    "medium",
+    "low"
+  ],
+  "default_backlog_priority": "medium",
+  "release_view_label": "Release",
+  "default_release": "",
+  "refresh_seconds": 60,
+  "modules": [
+    {
+      "id": "platform",
+      "name": "Platform",
+      "description": "Made-up module.",
+      "examples": []
+    }
+  ],
+  "release_mode": "single",
+  "delivery_policy": {
+    "schema_version": 1,
+    "staging": {
+      "enabled": false,
+      "branch": "stage",
+      "target": "disabled"
+    },
+    "completion": "verified-stable-package",
+    "delivery_target": "Rehearsal only; nothing is delivered",
+    "required_checks": [
+      "descriptor",
+      "tracker-link"
+    ]
+  },
+  "execution_policy": {
+    "schema_version": 3,
+    "implementation_limit": 5,
+    "review_limit": 5,
+    "batch_limit": 5
+  },
+  "process_instructions": {
+    "schema_version": 2,
+    "required_checks": [
+      "descriptor",
+      "tracker-link"
+    ]
+  }
+}
